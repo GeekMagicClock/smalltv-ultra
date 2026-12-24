@@ -25,4 +25,6 @@ Thank you.
 
 - 🏠 **[Home Assistant](https://github.com/adrienbrault/geekmagic-hacs)** – Home Assistant integration for SmallTV-Pro, Ultra, and compatible GeekMagic displays.
 
+- 🐱 **[LeronBot](https://github.com/Leronida/LeronBot-GeekMagic)** – A Windows companion that uses the SmallTV-Ultra’s built-in photo album to show an animated pet that reacts to desktop activity. **No firmware flashing required.**
+
 💜 Thanks to the open-source community for extending GeekMagic devices!
